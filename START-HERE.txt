@@ -1,0 +1,10 @@
+HOW TO OPEN THE PROJECT
+=======================
+
+1. Unzip this folder.
+2. Double-click  index.html  (opens in Chrome/Edge/Firefox).
+3. Choose your preferences and click "Recommend Dresses".
+
+No Python or installation needed for this.
+
+Optional: the full Flask version is in the backend/ folder (see README.md).

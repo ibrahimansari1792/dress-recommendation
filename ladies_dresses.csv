@@ -1,0 +1,430 @@
+Product_ID,Product_Name,Category,Dress_Type,Color,Fabric,Size,Occasion,Season,Style,Price,Rating,Brand
+P0189,Chic Threads Green Velvet Off-Shoulder Top,Top,Off-Shoulder Top,Green,Velvet,"XS,S,L,XL,XXL",Festive,Summer,Traditional,940,4.4,Chic Threads
+P0360,Rangrez Purple Cotton Flared,Jeans,Flared,Purple,Cotton,"XS,S,M,L,XL",Vacation,All Season,Minimalist,740,4.8,Rangrez
+P0352,Vastraa Purple Linen Culottes,Palazzo,Culottes,Purple,Linen,"XS,S,M,L,XL,XXL",Wedding,Winter,Contemporary,590,4.9,Vastraa
+P0263,Aaranya Beige Linen A-Line,Kurti,A-Line,Beige,Linen,"XS,M,XXL",Traditional,All Season,Bohemian,1060,3.9,Aaranya
+P0328,Rangrez Grey Polyester Mom Fit,Jeans,Mom Fit,Grey,Polyester,"S,L,XL",Casual,Summer,Bohemian,1140,2.9,Rangrez
+P0203,Vastraa Yellow Georgette Silk Saree,Saree,Silk Saree,Yellow,Georgette,"M,L,XL",Traditional,Winter,Contemporary,2460,3.7,Vastraa
+P0278,Zara Bloom Green Net Banarasi Saree,Saree,Banarasi Saree,Green,Net,"XS,S,M,L,XL,XXL",Festive,All Season,Bohemian,2410,3.4,Zara Bloom
+P0112,Urban Weave Blue Crepe Patiala Suit,Salwar Suit,Patiala Suit,Blue,Crepe,"XS,S,M,L,XL,XXL",Office,Summer,Traditional,1990,4.7,Urban Weave
+P0097,Rangrez Black Linen Bootcut,Jeans,Bootcut,Black,Linen,"XS,S,M,L,XL,XXL",Office,Winter,Contemporary,1130,2.9,Rangrez
+P0050,Rangrez Purple Satin Evening Gown,Gown,Evening Gown,Purple,Satin,"XS,S,M,L,XL,XXL",Festive,Summer,Western,4560,3.7,Rangrez
+P0269,Zara Bloom Mustard Georgette Three-Piece Set,Co-ord Set,Three-Piece Set,Mustard,Georgette,"XS,XL,XXL",Formal,Winter,Bohemian,1710,4.3,Zara Bloom
+P0196,Nirvana Fashion Mustard Denim Blouse,Top,Blouse,Mustard,Denim,"XS,S,M,XL,XXL",Office,Winter,Western,730,4.0,Nirvana Fashion
+P0295,Vastraa Green Satin Fit and Flare Gown,Gown,Fit and Flare Gown,Green,Satin,"XS,S,M,XL",Festive,All Season,Western,4530,3.8,Vastraa
+P0135,Chic Threads Grey Satin Flared,Jeans,Flared,Grey,Satin,"XS,M,L,XL",Office,Winter,Indo-Western,1630,4.1,Chic Threads
+P0373,Rangrez Teal Silk Fitted Jumpsuit,Jumpsuit,Fitted Jumpsuit,Teal,Silk,"XS,S,XL,XXL",Office,All Season,Traditional,3400,4.1,Rangrez
+P0075,Zara Bloom Mustard Net Georgette Saree,Saree,Georgette Saree,Mustard,Net,"XS,M,L,XL",Office,Summer,Indo-Western,3170,4.6,Zara Bloom
+P0146,Zara Bloom Teal Cotton Banarasi Saree,Saree,Banarasi Saree,Teal,Cotton,"XS,S,M,L,XL,XXL",Wedding,Winter,Contemporary,1480,,Zara Bloom
+P0332,Urban Weave Mustard Georgette A-Line Dress,Dress,A-Line Dress,Mustard,Georgette,"XS,M,L,XL,XXL",Party,Summer,Bohemian,1490,3.1,Urban Weave
+P0288,Lotus Couture Grey Rayon Chiffon Saree,Saree,Chiffon Saree,Grey,Rayon,"XS,S,M,L,XL,XXL",Vacation,Winter,Western,1530,3.5,Lotus Couture
+P0358,Zara Bloom Orange Net Patiala Suit,Salwar Suit,Patiala Suit,Orange,Net,"XS,S,M,L,XXL",Festive,All Season,Minimalist,1570,3.9,Zara Bloom
+P0285,Meraki Styles Mustard Silk Ball Gown,Gown,Ball Gown,Mustard,Silk,"XS,S,M,L,XL,XXL",Festive,Winter,Minimalist,5440,3.1,Meraki Styles
+P0419,Chic Threads Navy Net Mermaid Gown,Gown,Mermaid Gown,Navy,Net,"M,L,XXL",Vacation,All Season,Minimalist,4570,3.6,Chic Threads
+P0018,Nirvana Fashion Maroon Crepe Silk Saree,Saree,Silk Saree,Maroon,Crepe,"XS,S,M,L,XXL",Formal,Summer,Minimalist,1700,3.8,Nirvana Fashion
+P0420,Lotus Couture Black Cotton Pleated Skirt,Skirt,Pleated Skirt,Black,Cotton,"M,L,XXL",Casual,Winter,Indo-Western,620,3.6,Lotus Couture
+P0193,Rangrez Navy Rayon Ball Gown,Gown,Ball Gown,Navy,Rayon,"XS,M,L",Vacation,All Season,Minimalist,2620,3.2,Rangrez
+P0344,Chic Threads Purple Linen Straight Suit,Salwar Suit,Straight Suit,Purple,Linen,"XS,S,L,XXL",Party,Summer,Minimalist,1790,,Chic Threads
+P0171,Aaranya Black Silk Three-Piece Set,Co-ord Set,Three-Piece Set,Black,Silk,"XS,S,M,L,XL,XXL",Party,All Season,Bohemian,3120,3.4,Aaranya
+P0416,Vastraa Maroon Velvet Georgette Saree,Saree,Georgette Saree,Maroon,Velvet,"XS,L,XXL",Wedding,Winter,Traditional,4090,3.6,Vastraa
+P0013,Meraki Styles Blue Silk Sharara Suit,Salwar Suit,Sharara Suit,Blue,Silk,"XS,S,M,L,XL,XXL",Formal,All Season,Indo-Western,3360,3.0,Meraki Styles
+P0128,Lotus Couture Purple Chiffon Patiala Suit,Salwar Suit,Patiala Suit,Purple,Chiffon,"XS,XL,XXL",Formal,All Season,Minimalist,2030,4.8,Lotus Couture
+P0182,Saffron Studio Navy Polyester Banarasi Saree,Saree,Banarasi Saree,Navy,Polyester,"XS,S,XXL",Formal,Winter,Contemporary,1240,3.6,Saffron Studio
+P0144,Zara Bloom Teal Silk Bodycon,Dress,Bodycon,Teal,Silk,"XS,S,M,L,XXL",Party,Winter,Western,2870,3.8,Zara Bloom
+P0057,Vastraa Purple Rayon Chiffon Saree,Saree,Chiffon Saree,Purple,Rayon,"S,M,L,XL,XXL",Office,All Season,Contemporary,2030,2.9,Vastraa
+P0119,Nirvana Fashion Navy Polyester A-Line Lehenga,Lehenga,A-Line Lehenga,Navy,Polyester,"S,M,L,XL,XXL",Festive,All Season,Western,4330,4.3,Nirvana Fashion
+P0023,Vastraa Purple Chiffon Shirt-Skirt Set,Co-ord Set,Shirt-Skirt Set,Purple,Chiffon,"XS,S,M,L,XL,XXL",Festive,Winter,Contemporary,1920,4.5,Vastraa
+P0231,Lotus Couture Mustard Georgette Anarkali,Kurti,Anarkali,Mustard,Georgette,"XS,S,M,L,XL,XXL",Casual,Monsoon,Indo-Western,1240,3.2,Lotus Couture
+P0088,Lotus Couture Mustard Polyester Shirt-Skirt Set,Co-ord Set,Shirt-Skirt Set,Mustard,Polyester,"S,M,XXL",Formal,All Season,Minimalist,1590,3.6,Lotus Couture
+P0098,Nirvana Fashion Mustard Net Wrap Skirt,Skirt,Wrap Skirt,Mustard,Net,"XS,S,M,XL,XXL",Vacation,Monsoon,Traditional,1260,3.8,Nirvana Fashion
+P0355,Aaranya Orange Net Anarkali,Kurti,Anarkali,Orange,Net,"M,L,XL,XXL",Office,Summer,Indo-Western,1140,3.6,Aaranya
+P0069,Lotus Couture White Satin Pencil Skirt,Skirt,Pencil Skirt,White,Satin,"XS,M,L,XL",Casual,Winter,Traditional,990,3.1,Lotus Couture
+P0036,Vastraa Grey Georgette Crop Top,Top,Crop Top,Grey,Georgette,"XS,M,L,XL",Wedding,Winter,Bohemian,790,4.9,Vastraa
+P0316,Zara Bloom Blue Silk Party Lehenga,Lehenga,Party Lehenga,Blue,Silk,"XS,L,XL",Festive,All Season,Indo-Western,8550,3.2,Zara Bloom
+P0005,Rangrez Grey Satin A-Line Skirt,Skirt,A-Line Skirt,Grey,Satin,"XS,S,M,L,XL,XXL",Party,Winter,Western,810,2.9,Rangrez
+P0179,Meraki Styles Navy Satin Culottes,Palazzo,Culottes,Navy,Satin,"XS,S,XL,XXL",Formal,Monsoon,Contemporary,670,4.1,Meraki Styles
+P0380,Saffron Studio Pink Cotton Pleated Skirt,Skirt,Pleated Skirt,Pink,Cotton,"S,M,XL",Wedding,Winter,Traditional,780,4.2,Saffron Studio
+P0317,Aaranya Yellow Crepe Pencil Skirt,Skirt,Pencil Skirt,Yellow,Crepe,"S,M,XL,XXL",Vacation,Winter,Bohemian,960,3.0,Aaranya
+P0115,Lotus Couture Red Crepe Circular Lehenga,Lehenga,Circular Lehenga,Red,Crepe,"M,L,XL,XXL",Party,Monsoon,Minimalist,4640,4.6,Lotus Couture
+P0350,Lotus Couture Maroon Cotton Mom Fit,Jeans,Mom Fit,Maroon,Cotton,"XS,S,M,L,XL,XXL",Formal,All Season,Traditional,1140,4.4,Lotus Couture
+P0046,Zara Bloom Green Crepe Sharara Suit,Salwar Suit,Sharara Suit,Green,Crepe,"XS,S,XL",Traditional,Monsoon,Minimalist,1720,3.4,Zara Bloom
+P0158,Chic Threads White Rayon High-Low,Kurti,High-Low,White,Rayon,"XS,S,M,L,XXL",Traditional,Summer,Traditional,860,3.0,Chic Threads
+P0271,Saffron Studio Green Chiffon Wrap Skirt,Skirt,Wrap Skirt,Green,Chiffon,"XS,L,XL",Casual,Summer,Minimalist,870,4.3,Saffron Studio
+P0111,Lotus Couture Pink Chiffon Culottes,Palazzo,Culottes,Pink,Chiffon,"S,L,XL,XXL",Party,Monsoon,Minimalist,800,3.9,Lotus Couture
+P0376,Vastraa Maroon Crepe A-Line Skirt,Skirt,A-Line Skirt,Maroon,Crepe,"XS,S,M,L,XL,XXL",Party,Summer,Traditional,880,4.6,Vastraa
+P0198,Saffron Studio Black Cotton Maxi Dress,Dress,Maxi Dress,Black,Cotton,"XS,M,L,XL,XXL",Party,Winter,Traditional,1470,3.5,Saffron Studio
+P0356,Meraki Styles Maroon Georgette Two-Piece Set,Co-ord Set,Two-Piece Set,Maroon,Georgette,"XS,S,M,XL",Wedding,All Season,Indo-Western,1850,2.8,Meraki Styles
+P0345,Vastraa Mustard Silk Shirt-Skirt Set,Co-ord Set,Shirt-Skirt Set,Mustard,Silk,"XS,M,L,XL,XXL",Office,All Season,Traditional,3060,3.2,Vastraa
+P0314,Zara Bloom Red Cotton Party Lehenga,Lehenga,Party Lehenga,Red,Cotton,"S,M,L",Traditional,All Season,Minimalist,4720,3.1,Zara Bloom
+P0324,Zara Bloom Teal Net Culotte Jumpsuit,Jumpsuit,Culotte Jumpsuit,Teal,Net,"XS,M,L,XL",Party,All Season,Western,1840,4.7,Zara Bloom
+P0139,Saffron Studio Teal Chiffon Chiffon Saree,Saree,Chiffon Saree,Teal,Chiffon,"S,M,L,XL,XXL",Wedding,All Season,Western,1960,3.6,Saffron Studio
+P0335,Urban Weave Black Silk Skinny Fit,Jeans,Skinny Fit,Black,Silk,"XS,M,L,XL",Traditional,Winter,Western,1450,3.5,Urban Weave
+P9002,Zara Bloom Teal Polyester Silk Saree,Saree,Silk Saree,Teal,Polyester,"XS,S,L,XL",Party,Summer,Indo-Western,1600,7.5,Zara Bloom
+P0199,Saffron Studio Maroon Satin Culottes,Palazzo,Culottes,Maroon,,"S,M,L,XL,XXL",Office,Winter,Contemporary,890,3.4,Saffron Studio
+P0118,Chic Threads Purple Crepe Culottes,Palazzo,Culottes,Purple,Crepe,"M,L,XL,XXL",Vacation,Summer,Contemporary,650,4.9,Chic Threads
+P0197,Nirvana Fashion Red Velvet Straight Suit,Salwar Suit,Straight Suit,Red,Velvet,"XS,L,XL,XXL",Casual,Summer,Traditional,2690,4.2,Nirvana Fashion
+P0266,Nirvana Fashion Blue Crepe Sharara Suit,Salwar Suit,Sharara Suit,Blue,Crepe,"S,XL,XXL",Party,All Season,Traditional,1720,3.9,Nirvana Fashion
+P0336,Chic Threads Mustard Net Chiffon Saree,Saree,Chiffon Saree,Mustard,Net,"M,XL,XXL",Formal,Monsoon,Bohemian,2460,4.0,Chic Threads
+P0102,Lotus Couture Black Crepe Culottes,Palazzo,Culottes,Black,Crepe,"XS,S,M,L,XL,XXL",Party,All Season,Indo-Western,690,3.4,Lotus Couture
+P0361,Aaranya Black Satin Fit and Flare Gown,Gown,Fit and Flare Gown,Black,Satin,"XS,S,M,XL,XXL",Vacation,Winter,Minimalist,3560,3.9,Aaranya
+P0004,Nirvana Fashion Black Satin Wide Leg Jumpsuit,Jumpsuit,Wide Leg Jumpsuit,Black,Satin,"M,L,XXL",Wedding,Monsoon,Traditional,2550,3.6,Nirvana Fashion
+P0289,Chic Threads Green Velvet Mermaid Gown,Gown,Mermaid Gown,Green,Velvet,"XS,S,M,XL",Office,All Season,Bohemian,5230,4.4,Chic Threads
+P0053,Aaranya Purple Chiffon Shirt-Skirt Set,Co-ord Set,Shirt-Skirt Set,Purple,Chiffon,"XS,S,M,L,XL,XXL",Party,Monsoon,Minimalist,1900,4.4,Aaranya
+P0188,Nirvana Fashion Yellow Velvet Fitted Jumpsuit,Jumpsuit,Fitted Jumpsuit,Yellow,Velvet,"XS,S,XL,XXL",Festive,Winter,Traditional,2470,3.8,Nirvana Fashion
+P0185,Aaranya Purple Chiffon Blouse,Top,Blouse,Purple,Chiffon,"XS,S,M,XL",Party,Summer,Bohemian,580,4.2,Aaranya
+P0085,Rangrez Yellow Crepe Patiala Suit,Salwar Suit,Patiala Suit,Yellow,Crepe,"XS,S,M",Vacation,Winter,Traditional,1630,4.4,Rangrez
+P0160,Zara Bloom Red Georgette Culottes,Palazzo,Culottes,Red,Georgette,"S,L,XL,XXL",Traditional,All Season,Traditional,660,3.3,Zara Bloom
+P0247,Nirvana Fashion Orange Satin Shirt-Skirt Set,Co-ord Set,Shirt-Skirt Set,Orange,Satin,"XS,S,M,L,XXL",Office,Winter,Contemporary,2510,3.1,Nirvana Fashion
+P0274,Aaranya Grey Polyester Flared,Jeans,Flared,Grey,Polyester,"S,L,XL",Casual,Winter,Bohemian,760,3.4,Aaranya
+P0262,Chic Threads Purple Net Ball Gown,Gown,Ball Gown,Purple,Net,"XS,M,L,XXL",Party,All Season,Western,4030,3.9,Chic Threads
+P0094,Nirvana Fashion Blue Georgette Straight Cut,Kurti,Straight Cut,Blue,Georgette,"XS,S,M,L,XXL",Traditional,Summer,Indo-Western,920,4.6,Nirvana Fashion
+P0412,Saffron Studio Purple Linen Printed Palazzo,Palazzo,Printed Palazzo,Purple,Linen,"M,L,XL,XXL",Formal,All Season,Traditional,870,3.0,Saffron Studio
+P0228,Aaranya Beige Rayon Printed Palazzo,Palazzo,Printed Palazzo,Beige,Rayon,"XS,M,L,XL,XXL",Vacation,Winter,Western,530,4.8,Aaranya
+P0089,Lotus Couture White Rayon A-Line Dress,Dress,A-Line Dress,White,Rayon,"XS,S,L,XL",Formal,Summer,Contemporary,1180,4.3,Lotus Couture
+P0248,Rangrez Red Crepe Pencil Skirt,Skirt,Pencil Skirt,Red,Crepe,"XS,S,M,L",Festive,Summer,Indo-Western,720,4.9,Rangrez
+P0329,Rangrez Green Velvet A-Line,Kurti,A-Line,Green,Velvet,"XS,M,L,XL",Traditional,Monsoon,Indo-Western,1520,3.1,Rangrez
+P0375,Chic Threads Red Polyester Shirt-Skirt Set,Co-ord Set,Shirt-Skirt Set,Red,Polyester,"XS,S,M,L,XL,XXL",Wedding,Summer,Traditional,1820,3.1,Chic Threads
+P0027,Saffron Studio Navy Denim Off-Shoulder Top,Top,Off-Shoulder Top,Navy,Denim,"S,M,XXL",Party,Monsoon,Bohemian,620,4.1,Saffron Studio
+P0125,Lotus Couture Grey Satin Tunic,Top,Tunic,Grey,,"XS,S,L",Traditional,All Season,Minimalist,890,3.9,Lotus Couture
+P0235,Nirvana Fashion Navy Linen Ball Gown,Gown,Ball Gown,Navy,Linen,"XS,S,M,L,XL,XXL",Formal,All Season,Contemporary,4430,3.1,Nirvana Fashion
+P0145,Meraki Styles Navy Satin A-Line Skirt,Skirt,A-Line Skirt,Navy,Satin,"XS,S,M,L,XL,XXL",Casual,Summer,Bohemian,790,4.7,Meraki Styles
+P0126,Zara Bloom Maroon Rayon Printed Palazzo,Palazzo,Printed Palazzo,Maroon,Rayon,"S,M,XXL",Office,Monsoon,Minimalist,420,3.1,Zara Bloom
+P0300,Rangrez Pink Chiffon A-Line Skirt,Skirt,A-Line Skirt,Pink,Chiffon,"XS,S,M,XL",Casual,Summer,Minimalist,820,4.3,Rangrez
+P0279,Saffron Studio Purple Linen Tunic,Top,Tunic,Purple,Linen,"S,M,XXL",Traditional,Monsoon,Minimalist,570,3.7,Saffron Studio
+P0068,Nirvana Fashion Red Crepe Bootcut,Jeans,Bootcut,Red,Crepe,"S,M,XL,XXL",Wedding,Summer,Minimalist,870,4.7,Nirvana Fashion
+P0092,Chic Threads White Georgette Georgette Saree,Saree,Georgette Saree,White,Georgette,"XS,S,M,L,XL,XXL",Festive,All Season,Minimalist,1620,3.9,Chic Threads
+P0002,Zara Bloom Beige Chiffon Evening Gown,Gown,Evening Gown,Beige,Chiffon,"XS,S,M,L,XL",Traditional,Winter,Bohemian,3800,4.9,Zara Bloom
+P0016,Saffron Studio Black Cotton Straight Cut,Kurti,Straight Cut,Black,Cotton,"XS,S,XL",Vacation,Winter,Traditional,1000,3.3,Saffron Studio
+P0134,Rangrez Mustard Cotton Shirt-Skirt Set,Co-ord Set,Shirt-Skirt Set,Mustard,Cotton,"XS,S,L,XL",Wedding,Summer,Bohemian,1620,3.4,Rangrez
+P0225,Vastraa Blue Polyester A-Line,Kurti,A-Line,Blue,Polyester,"XS,S,M,L,XL,XXL",Office,Monsoon,Western,630,3.4,Vastraa
+P0332,Urban Weave Mustard Georgette A-Line Dress,Dress,A-Line Dress,Mustard,Georgette,"XS,M,L,XL,XXL",Party,Summer,Bohemian,1490,3.1,Urban Weave
+P0127,Nirvana Fashion Orange Silk A-Line Lehenga,Lehenga,A-Line Lehenga,Orange,Silk,"S,L,XL,XXL",Festive,Monsoon,Minimalist,8370,4.1,Nirvana Fashion
+P0418,Aaranya Yellow Denim Solid Palazzo,Palazzo,Solid Palazzo,Yellow,Denim,"S,M,L,XL",Vacation,All Season,Traditional,700,3.5,Aaranya
+P0331,Saffron Studio White Silk Bodycon,Dress,Bodycon,White,Silk,"XS,S,M,L,XL,XXL",Vacation,Monsoon,Traditional,3200,4.8,Saffron Studio
+P0186,Chic Threads Beige Chiffon Cotton Saree,Saree,Cotton Saree,Beige,Chiffon,"XS,S,M,L,XXL",Traditional,All Season,Traditional,2810,3.6,Chic Threads
+P0245,Aaranya Red Cotton Pleated Skirt,Skirt,Pleated Skirt,Red,Cotton,"XS,S,M,L,XXL",Festive,Winter,Minimalist,550,4.5,Aaranya
+P0407,Aaranya Pink Velvet Bridal Lehenga,Lehenga,Bridal Lehenga,Pink,Velvet,"XS,S,M,L,XL,XXL",Formal,Summer,Western,6370,3.5,Aaranya
+P0152,Vastraa Blue Polyester Straight Fit,Jeans,Straight Fit,Blue,Polyester,"XS,S,M,L",Vacation,Winter,Bohemian,1080,3.6,Vastraa
+P0007,Aaranya Yellow Chiffon Mermaid Gown,Gown,Mermaid Gown,Yellow,Chiffon,"S,L,XXL",Party,All Season,Traditional,5370,3.6,Aaranya
+P0365,Urban Weave Navy Linen Banarasi Saree,Saree,Banarasi Saree,Navy,Linen,"XS,S,M,L,XXL",Traditional,Monsoon,Indo-Western,2520,4.1,Urban Weave
+P0090,Zara Bloom Black Denim Fitted Jumpsuit,Jumpsuit,Fitted Jumpsuit,Black,Denim,"XS,S,M,L,XXL",Office,Winter,Bohemian,1510,4.6,Zara Bloom
+P0282,Saffron Studio Maroon Crepe Fit and Flare Gown,Gown,Fit and Flare Gown,Maroon,Crepe,"XS,S,L,XL,XXL",Festive,All Season,Western,3920,4.0,Saffron Studio
+P0308,Zara Bloom Beige Polyester Two-Piece Set,Co-ord Set,Two-Piece Set,Beige,Polyester,"XS,M,L,XL,XXL",Traditional,Summer,Contemporary,1650,4.0,Zara Bloom
+P0060,Urban Weave Red Silk Shirt-Skirt Set,Co-ord Set,Shirt-Skirt Set,Red,Silk,"XS,S,M,L,XL,XXL",Vacation,Monsoon,Minimalist,3060,3.0,Urban Weave
+P0406,Vastraa Yellow Velvet A-Line Lehenga,Lehenga,A-Line Lehenga,Yellow,Velvet,"XS,S,XL,XXL",Traditional,Monsoon,Western,8480,4.0,Vastraa
+P0030,Saffron Studio Teal Silk Party Lehenga,Lehenga,Party Lehenga,Teal,Silk,"S,M,L,XL,XXL",Vacation,Winter,Bohemian,9820,4.4,Saffron Studio
+P0150,Saffron Studio Red Silk A-Line Skirt,Skirt,A-Line Skirt,Red,Silk,"XS,S,M,L,XL,XXL",Party,All Season,Bohemian,1450,2.8,Saffron Studio
+P0239,Lotus Couture White Silk Fitted Jumpsuit,Jumpsuit,Fitted Jumpsuit,White,Silk,"XS,M,L,XL,XXL",Wedding,Summer,Indo-Western,2350,3.2,Lotus Couture
+P0305,Nirvana Fashion Mustard Cotton A-Line Dress,Dress,A-Line Dress,Mustard,Cotton,"XS,L,XL",Wedding,Summer,Bohemian,1490,4.0,Nirvana Fashion
+P0226,Lotus Couture Teal Satin Mom Fit,Jeans,Mom Fit,Teal,Satin,"XS,S,L,XL",Party,Monsoon,Bohemian,1270,5.0,Lotus Couture
+P0120,Chic Threads Green Silk A-Line Lehenga,Lehenga,A-Line Lehenga,Green,Silk,"XS,S,M,XL,XXL",Traditional,All Season,Indo-Western,9750,4.4,Chic Threads
+P0254,Vastraa Black Polyester Culotte Jumpsuit,Jumpsuit,Culotte Jumpsuit,Black,Polyester,"XS,S,M,XL,XXL",Formal,Monsoon,Minimalist,1160,4.6,Vastraa
+P0306,Rangrez Grey Polyester Bootcut,Jeans,Bootcut,Grey,Polyester,"XS,M,L",Formal,Summer,Western,910,4.9,Rangrez
+P0074,Lotus Couture Beige Net Angrakha,Kurti,Angrakha,Beige,Net,"XS,S,M,L,XL,XXL",Office,Summer,Bohemian,930,3.9,Lotus Couture
+P0215,Saffron Studio Grey Velvet Mom Fit,Jeans,Mom Fit,Grey,Velvet,"XS,S,M,L,XXL",Party,All Season,Minimalist,1440,3.7,Saffron Studio
+P0131,Meraki Styles Green Denim Anarkali Suit,Salwar Suit,Anarkali Suit,Green,Denim,"XS,S,L,XL,XXL",Party,Winter,Contemporary,1790,4.3,Meraki Styles
+P0389,Aaranya Purple Satin Pencil Skirt,Skirt,Pencil Skirt,Purple,Satin,"XS,S,M,L,XXL",Formal,Monsoon,Contemporary,1020,3.6,Aaranya
+P0366,Aaranya Yellow Net Wide Leg Jumpsuit,Jumpsuit,Wide Leg Jumpsuit,Yellow,Net,"XS,S,M,L,XL,XXL",Casual,Summer,Traditional,2100,3.4,Aaranya
+P0183,Nirvana Fashion Purple Polyester Angrakha,Kurti,Angrakha,Purple,Polyester,"XS,S,M,L,XL,XXL",Traditional,Winter,Indo-Western,800,4.8,Nirvana Fashion
+P0253,Meraki Styles Beige Silk Maxi Dress,Dress,Maxi Dress,Beige,Silk,"XS,S,M,L,XL,XXL",Wedding,Monsoon,Bohemian,2690,4.0,Meraki Styles
+P0261,Zara Bloom Navy Georgette Circular Lehenga,Lehenga,Circular Lehenga,Navy,Georgette,"XS,S,M,L,XXL",Office,All Season,Western,5730,4.3,Zara Bloom
+P0220,Urban Weave Navy Net Wide Leg Jumpsuit,Jumpsuit,Wide Leg Jumpsuit,Navy,Net,"S,L,XL,XXL",Vacation,Monsoon,Minimalist,1550,3.1,Urban Weave
+P0107,Urban Weave Red Linen Pencil Skirt,Skirt,Pencil Skirt,Red,Linen,"S,M,XXL",Wedding,Monsoon,Minimalist,620,3.5,Urban Weave
+P0149,Meraki Styles Orange Silk Pencil Skirt,Skirt,Pencil Skirt,Orange,Silk,"S,M,L,XXL",Formal,Monsoon,Western,980,2.8,Meraki Styles
+P0399,Zara Bloom Beige Denim Anarkali Suit,Salwar Suit,Anarkali Suit,Beige,Denim,"M,L,XXL",Wedding,All Season,Indo-Western,1520,4.7,Zara Bloom
+P0073,Rangrez Navy Rayon Solid Palazzo,Palazzo,Solid Palazzo,Navy,Rayon,"XS,XL,XXL",Office,Winter,Contemporary,560,4.4,Rangrez
+P0391,Rangrez Green Cotton Circular Lehenga,Lehenga,Circular Lehenga,Green,Cotton,"XS,S,M,L,XL,XXL",Formal,Monsoon,Indo-Western,5340,4.6,Rangrez
+P0246,Lotus Couture Teal Denim Two-Piece Set,Co-ord Set,Two-Piece Set,Teal,Denim,"XS,S,M",Traditional,All Season,Contemporary,1880,4.5,Lotus Couture
+P0168,Meraki Styles Red Polyester A-Line Dress,Dress,A-Line Dress,Red,Polyester,"XS,S,M,L,XL,XXL",Office,Winter,Contemporary,1220,4.2,Meraki Styles
+P0405,Chic Threads Beige Chiffon A-Line Skirt,Skirt,A-Line Skirt,Beige,,"S,M,L,XL,XXL",Party,Summer,Minimalist,670,4.1,Chic Threads
+P0301,Rangrez Black Linen Two-Piece Set,Co-ord Set,Two-Piece Set,Black,Linen,"S,M,XL,XXL",Party,Summer,Western,2040,2.8,Rangrez
+P0371,Vastraa Orange Velvet Angrakha,Kurti,Angrakha,Orange,Velvet,"XS,L,XL,XXL",Vacation,All Season,Bohemian,1420,4.9,Vastraa
+P0181,Zara Bloom Yellow Denim Silk Saree,Saree,Silk Saree,Yellow,Denim,"M,L,XXL",Festive,Summer,Indo-Western,1670,4.7,Zara Bloom
+P0364,Meraki Styles Green Velvet Solid Palazzo,Palazzo,Solid Palazzo,Green,Velvet,"XS,S,M,L,XL,XXL",Wedding,All Season,Contemporary,930,3.5,Meraki Styles
+P0160,Zara Bloom Red Georgette Culottes,Palazzo,Culottes,Red,Georgette,"S,L,XL,XXL",Traditional,All Season,Traditional,660,3.3,Zara Bloom
+P0283,Aaranya Maroon Silk Two-Piece Set,Co-ord Set,Two-Piece Set,Maroon,Silk,"S,L,XXL",Vacation,Monsoon,Contemporary,3020,3.5,Aaranya
+P0227,Urban Weave White Linen Party Lehenga,Lehenga,Party Lehenga,White,Linen,"XS,XL,XXL",Casual,All Season,Contemporary,5930,2.8,Urban Weave
+P0041,Vastraa Orange Velvet Party Lehenga,Lehenga,Party Lehenga,Orange,Velvet,"S,M,L,XL,XXL",Vacation,All Season,Traditional,8870,4.0,Vastraa
+P0349,Nirvana Fashion Green Satin Chiffon Saree,Saree,Chiffon Saree,Green,Satin,"S,M,XL,XXL",Vacation,All Season,Western,1980,4.8,Nirvana Fashion
+P0280,Urban Weave Maroon Linen Party Lehenga,Lehenga,Party Lehenga,Maroon,Linen,"S,M,L,XXL",Office,Winter,Minimalist,4330,4.4,Urban Weave
+P0377,Zara Bloom Beige Georgette Banarasi Saree,Saree,Banarasi Saree,Beige,Georgette,"XS,S,M,XL",Office,Winter,Traditional,2150,3.7,Zara Bloom
+P0081,Zara Bloom White Denim Fitted Jumpsuit,Jumpsuit,Fitted Jumpsuit,White,Denim,"XS,S,M,L,XL,XXL",Formal,Winter,Bohemian,1530,3.2,Zara Bloom
+P0218,Lotus Couture Green Satin A-Line Lehenga,Lehenga,A-Line Lehenga,Green,Satin,"S,M,L,XL,XXL",Formal,All Season,Traditional,6340,3.9,Lotus Couture
+P0397,Urban Weave Red Cotton Straight Suit,Salwar Suit,Straight Suit,Red,Cotton,"M,L,XL,XXL",Office,Monsoon,Bohemian,1240,3.9,Urban Weave
+P0390,Saffron Studio Orange Chiffon Banarasi Saree,Saree,Banarasi Saree,Orange,Chiffon,"S,L,XXL",Party,Monsoon,Western,2390,4.5,Saffron Studio
+P0001,Chic Threads Black Polyester Two-Piece Set,Co-ord Set,Two-Piece Set,Black,Polyester,"XS,XL,XXL",Festive,Winter,Western,1440,2.9,Chic Threads
+P0362,Vastraa Green Rayon Wrap Dress,Dress,Wrap Dress,Green,Rayon,"S,L,XL,XXL",Festive,Summer,Contemporary,1580,3.4,Vastraa
+P0404,Rangrez Red Crepe Straight Cut,Kurti,Straight Cut,Red,Crepe,"XS,S,M,XL",Casual,Winter,Indo-Western,1000,4.2,Rangrez
+P0369,Zara Bloom Red Velvet Pleated Skirt,Skirt,Pleated Skirt,Red,Velvet,"XS,S,M,L,XL,XXL",Formal,All Season,Western,1180,3.0,Zara Bloom
+P0210,Chic Threads Grey Net Angrakha,Kurti,Angrakha,Grey,Net,"XS,L,XL,XXL",Traditional,Summer,Bohemian,1160,3.0,Chic Threads
+P0008,Lotus Couture Navy Polyester A-Line Skirt,Skirt,A-Line Skirt,Navy,Polyester,"S,M,L",Formal,Monsoon,Contemporary,610,4.9,Lotus Couture
+P0117,Nirvana Fashion Grey Velvet Wide Leg Jumpsuit,Jumpsuit,Wide Leg Jumpsuit,Grey,Velvet,"XS,S,XL",Party,All Season,Western,1900,3.5,Nirvana Fashion
+P0084,Urban Weave Maroon Velvet Georgette Saree,Saree,Georgette Saree,Maroon,Velvet,"XS,L,XXL",Casual,Summer,Indo-Western,3170,4.0,Urban Weave
+P0141,Nirvana Fashion Blue Linen Pencil Skirt,Skirt,Pencil Skirt,Blue,Linen,"XS,S,M,L,XL,XXL",Wedding,All Season,Minimalist,640,4.5,Nirvana Fashion
+P9001,Lotus Couture Blue Net Mermaid Gown,Gown,Mermaid Gown,Blue,Net,"XS,S,M,L,XL,XXL",Wedding,Monsoon,Bohemian,-500,4.1,Lotus Couture
+P0409,Aaranya Grey Cotton Angrakha,Kurti,Angrakha,Grey,Cotton,"XS,M,XL",Vacation,Summer,Indo-Western,1000,4.8,Aaranya
+P0339,Nirvana Fashion Yellow Net Straight Cut,Kurti,Straight Cut,Yellow,Net,"XS,S,M,L,XXL",Wedding,Summer,Contemporary,1270,3.1,Nirvana Fashion
+P0017,Zara Bloom Grey Cotton Blouse,Top,Blouse,Grey,Cotton,"XS,S,M,XL,XXL",Formal,All Season,Contemporary,550,4.3,Zara Bloom
+P0130,Vastraa Pink Rayon A-Line Skirt,Skirt,A-Line Skirt,Pink,Rayon,"XS,M,L",Casual,Winter,Minimalist,640,2.9,Vastraa
+P0067,Urban Weave Navy Linen Skinny Fit,Jeans,Skinny Fit,Navy,Linen,"XS,M,L,XXL",Office,Summer,Bohemian,1080,4.2,Urban Weave
+P0398,Vastraa Black Denim Georgette Saree,Saree,Georgette Saree,Black,Denim,"XS,S,M,XL,XXL",Wedding,All Season,Indo-Western,2350,4.5,Vastraa
+P0026,Lotus Couture Blue Linen Culotte Jumpsuit,Jumpsuit,Culotte Jumpsuit,Blue,Linen,"XS,S,M,L,XXL",Traditional,Summer,Contemporary,1940,3.5,Lotus Couture
+P0230,Zara Bloom Blue Cotton Straight Suit,Salwar Suit,Straight Suit,Blue,Cotton,"XS,S,M,L,XL,XXL",Casual,Summer,Traditional,1830,3.8,Zara Bloom
+P0388,Chic Threads Mustard Crepe Fitted Jumpsuit,Jumpsuit,Fitted Jumpsuit,Mustard,Crepe,"XS,S,M,L,XL,XXL",Casual,All Season,Bohemian,1710,4.3,Chic Threads
+P0394,Saffron Studio Yellow Satin Culottes,Palazzo,Culottes,Yellow,Satin,"XS,S,M,L,XL,XXL",Office,All Season,Minimalist,640,3.6,Saffron Studio
+P0267,Urban Weave Teal Georgette Maxi Dress,Dress,Maxi Dress,Teal,Georgette,"S,L,XL",Traditional,Summer,Contemporary,2100,3.2,Urban Weave
+P0318,Rangrez Black Linen Maxi Dress,Dress,Maxi Dress,Black,Linen,"S,M,XL",Formal,Monsoon,Bohemian,1440,4.0,Rangrez
+P0021,Zara Bloom Teal Polyester Silk Saree,Saree,Silk Saree,Teal,Polyester,"XS,S,L,XL",Party,Summer,Indo-Western,1600,4.9,Zara Bloom
+P0359,Zara Bloom Mustard Rayon Culotte Jumpsuit,Jumpsuit,Culotte Jumpsuit,Mustard,Rayon,"XS,S,L",Vacation,Summer,Minimalist,1470,4.0,Zara Bloom
+P0214,Aaranya Red Chiffon Evening Gown,Gown,Evening Gown,Red,Chiffon,"XS,S,M,L,XL,XXL",Wedding,Summer,Western,4300,4.2,Aaranya
+P0242,Zara Bloom White Denim A-Line Dress,Dress,A-Line Dress,White,Denim,"S,M,L,XXL",Office,All Season,Bohemian,1490,3.1,Zara Bloom
+P0165,Vastraa Purple Velvet Pencil Skirt,Skirt,Pencil Skirt,Purple,Velvet,"XS,S,M,XL,XXL",Vacation,Summer,Minimalist,1090,5.0,Vastraa
+P0232,Chic Threads Teal Polyester Fit and Flare Gown,Gown,Fit and Flare Gown,Teal,Polyester,"L,XL,XXL",Formal,Monsoon,Indo-Western,3060,3.6,Chic Threads
+P0162,Chic Threads Mustard Satin Ball Gown,Gown,Ball Gown,Mustard,Satin,"XS,S,M,L,XXL",Festive,Summer,Contemporary,4570,3.1,Chic Threads
+P0243,Nirvana Fashion Green Polyester Culotte Jumpsuit,Jumpsuit,Culotte Jumpsuit,Green,Polyester,"XS,S,M,XL,XXL",Office,Winter,Western,1290,4.3,Nirvana Fashion
+P0042,Nirvana Fashion Orange Velvet Straight Fit,Jeans,Straight Fit,Orange,Velvet,"S,M,XXL",Festive,Monsoon,Indo-Western,1600,4.0,Nirvana Fashion
+P0054,Zara Bloom Blue Velvet Sharara Suit,Salwar Suit,Sharara Suit,Blue,Velvet,"XS,S,M,L",Party,All Season,Western,2910,3.9,Zara Bloom
+P0299,Rangrez Red Satin Pleated Skirt,Skirt,Pleated Skirt,Red,,"XS,S,M,L,XL",Casual,Summer,Indo-Western,1290,3.3,Rangrez
+P0195,Vastraa Purple Velvet A-Line Skirt,Skirt,A-Line Skirt,Purple,Velvet,"S,M,L,XXL",Office,Winter,Western,1280,4.8,Vastraa
+P0024,Saffron Studio Yellow Rayon Off-Shoulder Top,Top,Off-Shoulder Top,Yellow,Rayon,"XS,S,M,L,XL,XXL",Formal,Monsoon,Indo-Western,540,4.9,Saffron Studio
+P0381,Aaranya Navy Velvet Cotton Saree,Saree,Cotton Saree,Navy,Velvet,"M,XL,XXL",Vacation,Winter,Western,2430,3.4,Aaranya
+P0408,Chic Threads Orange Chiffon A-Line Dress,Dress,A-Line Dress,Orange,Chiffon,"XS,L,XL",Festive,Winter,Western,1340,3.9,Chic Threads
+P0101,Chic Threads Navy Satin Anarkali,Kurti,Anarkali,Navy,Satin,"S,L,XL",Traditional,Monsoon,Minimalist,810,2.9,Chic Threads
+P0003,Rangrez Mustard Linen Georgette Saree,Saree,Georgette Saree,Mustard,Linen,"XS,M,L",Festive,Summer,Contemporary,2390,4.2,Rangrez
+P0100,Zara Bloom Yellow Satin Silk Saree,Saree,Silk Saree,Yellow,Satin,"XS,S,M,L,XL,XXL",Festive,Monsoon,Bohemian,2550,3.8,Zara Bloom
+P0114,Lotus Couture White Denim Cotton Saree,Saree,Cotton Saree,White,Denim,"S,M,L,XL",Office,Monsoon,Minimalist,1360,2.9,Lotus Couture
+P0252,Nirvana Fashion Red Net Silk Saree,Saree,Silk Saree,Red,Net,"XS,S,M,L,XL,XXL",Casual,Summer,Western,1810,4.4,Nirvana Fashion
+P0417,Urban Weave Purple Silk Evening Gown,Gown,Evening Gown,Purple,Silk,"XS,S,M,L,XL,XXL",Vacation,All Season,Western,7160,2.9,Urban Weave
+P0032,Meraki Styles Orange Georgette Off-Shoulder Top,Top,Off-Shoulder Top,Orange,Georgette,"XS,M,L,XL,XXL",Wedding,Summer,Bohemian,860,3.7,Meraki Styles
+P0176,Aaranya Blue Net Straight Cut,Kurti,Straight Cut,Blue,Net,"XS,L,XL,XXL",Wedding,All Season,Indo-Western,1240,4.1,Aaranya
+P0313,Zara Bloom Teal Denim Straight Fit,Jeans,Straight Fit,Teal,Denim,"XS,L,XXL",Traditional,Summer,Western,990,2.9,Zara Bloom
+P0234,Aaranya Teal Velvet Shift Dress,Dress,Shift Dress,Teal,Velvet,"XS,M,XXL",Formal,All Season,Bohemian,2580,4.3,Aaranya
+P0311,Chic Threads White Cotton Pencil Skirt,Skirt,Pencil Skirt,White,Cotton,"XS,S,M,L,XL",Vacation,Monsoon,Western,750,3.0,Chic Threads
+P0080,Zara Bloom Pink Cotton Wide Leg Jumpsuit,Jumpsuit,Wide Leg Jumpsuit,Pink,Cotton,"XS,S,M,L,XL,XXL",Vacation,Summer,Indo-Western,1290,3.5,Zara Bloom
+P0298,Nirvana Fashion White Polyester Printed Palazzo,Palazzo,Printed Palazzo,White,Polyester,"XS,S,L",Wedding,All Season,Bohemian,520,5.0,Nirvana Fashion
+P0142,Aaranya Teal Net Patiala Suit,Salwar Suit,Patiala Suit,Teal,Net,"S,L,XL",Casual,Summer,Traditional,1930,3.1,Aaranya
+P0065,Vastraa Black Crepe Off-Shoulder Top,Top,Off-Shoulder Top,Black,Crepe,"XS,S,M,L,XL,XXL",Office,Winter,Contemporary,830,3.5,Vastraa
+P0341,Zara Bloom Grey Polyester A-Line Lehenga,Lehenga,A-Line Lehenga,Grey,Polyester,"XS,S,M,L,XL",Office,Summer,Western,3670,3.6,Zara Bloom
+P0172,Vastraa Pink Satin Bodycon,Dress,Bodycon,Pink,Satin,"XS,S,L",Festive,Winter,Bohemian,1570,4.1,Vastraa
+P0202,Saffron Studio Teal Denim Printed Palazzo,Palazzo,Printed Palazzo,Teal,Denim,"XS,S,M,L,XL,XXL",Vacation,All Season,Indo-Western,790,,Saffron Studio
+P0177,Chic Threads Red Denim Straight Fit,Jeans,Straight Fit,Red,Denim,"XS,S,M,L,XL,XXL",Traditional,Monsoon,Minimalist,820,2.9,Chic Threads
+P0014,Rangrez Red Rayon Shift Dress,Dress,Shift Dress,Red,Rayon,"XS,XL,XXL",Vacation,Winter,Traditional,1920,4.8,Rangrez
+P0205,Vastraa Pink Silk Skinny Fit,Jeans,Skinny Fit,Pink,Silk,"S,M,XXL",Festive,All Season,Western,2170,3.8,Vastraa
+P0170,Urban Weave Pink Chiffon Printed Palazzo,Palazzo,Printed Palazzo,Pink,Chiffon,"S,M,L,XL,XXL",Vacation,Monsoon,Indo-Western,930,4.8,Urban Weave
+P0190,Saffron Studio Green Georgette Straight Cut,Kurti,Straight Cut,Green,Georgette,"XS,L,XL,XXL",Casual,All Season,Bohemian,870,2.9,Saffron Studio
+P0009,Lotus Couture Beige Silk Party Lehenga,Lehenga,Party Lehenga,Beige,Silk,"XS,M,XL,XXL",Festive,Winter,Western,7290,2.8,Lotus Couture
+P0156,Lotus Couture Orange Net Straight Cut,Kurti,Straight Cut,Orange,Net,"XS,M,XL,XXL",Formal,Summer,Western,1310,4.3,Lotus Couture
+P0401,Meraki Styles White Crepe Straight Suit,Salwar Suit,Straight Suit,White,Crepe,"XS,S,M,L,XXL",Traditional,Summer,Traditional,1780,4.6,Meraki Styles
+P0006,Rangrez Teal Polyester Blouse,Top,Blouse,Teal,Polyester,"XS,S,M,L,XL,XXL",Office,Winter,Contemporary,580,4.0,Rangrez
+P0079,Meraki Styles Yellow Silk Pleated Skirt,Skirt,Pleated Skirt,Yellow,Silk,"S,M,L,XXL",Casual,All Season,Contemporary,1280,4.3,Meraki Styles
+P0312,Zara Bloom Orange Linen Wide Leg Jumpsuit,Jumpsuit,Wide Leg Jumpsuit,Orange,Linen,"XS,M,XL",Vacation,Winter,Bohemian,1990,4.1,Zara Bloom
+P0095,Aaranya Grey Chiffon Shirt-Skirt Set,Co-ord Set,Shirt-Skirt Set,Grey,Chiffon,"XS,S,M,L,XL",Party,Monsoon,Bohemian,2120,3.6,Aaranya
+P0184,Vastraa White Velvet High-Low,Kurti,High-Low,White,Velvet,"XS,S,M,L,XL,XXL",Festive,Monsoon,Indo-Western,1480,4.1,Vastraa
+P0229,Nirvana Fashion Purple Silk A-Line Skirt,Skirt,A-Line Skirt,Purple,Silk,"S,M,L,XL,XXL",Vacation,Winter,Minimalist,1020,2.9,Nirvana Fashion
+P0338,Aaranya Purple Georgette Sharara Suit,Salwar Suit,Sharara Suit,Purple,Georgette,"XS,L,XXL",Wedding,Monsoon,Western,2060,3.3,Aaranya
+P0038,Saffron Studio Yellow Net Evening Gown,Gown,Evening Gown,Yellow,Net,"XS,S,L,XL,XXL",Traditional,Monsoon,Traditional,6710,4.2,Saffron Studio
+P0201,Urban Weave Mustard Polyester Bodycon,Dress,Bodycon,Mustard,Polyester,"XS,S,M,XXL",Office,All Season,Traditional,1610,4.4,Urban Weave
+P0323,Urban Weave Blue Denim Shirt-Skirt Set,Co-ord Set,Shirt-Skirt Set,Blue,Denim,"XS,S,M,L,XL",Wedding,Winter,Bohemian,1840,4.3,Urban Weave
+P0064,Saffron Studio Yellow Silk Culottes,Palazzo,Culottes,Yellow,Silk,"M,L,XL",Traditional,Summer,Indo-Western,1180,4.6,Saffron Studio
+P0175,Chic Threads Orange Denim Banarasi Saree,Saree,Banarasi Saree,Orange,Denim,"XS,S,M,XXL",Office,All Season,Indo-Western,2180,4.4,Chic Threads
+P0260,Saffron Studio Blue Rayon Wrap Dress,Dress,Wrap Dress,Blue,Rayon,"L,XL,XXL",Formal,Summer,Traditional,1780,3.3,Saffron Studio
+P0250,Saffron Studio Yellow Linen Three-Piece Set,Co-ord Set,Three-Piece Set,Yellow,Linen,"XS,S,M,L,XL,XXL",Festive,Winter,Minimalist,1550,4.2,Saffron Studio
+P0286,Zara Bloom Purple Velvet A-Line Lehenga,Lehenga,A-Line Lehenga,Purple,Velvet,"XS,S,L",Festive,Monsoon,Minimalist,5680,4.6,Zara Bloom
+P0292,Zara Bloom Red Polyester Circular Lehenga,Lehenga,Circular Lehenga,Red,Polyester,"XS,S,M,L,XL,XXL",Party,All Season,Contemporary,4730,3.8,Zara Bloom
+P0348,Lotus Couture Orange Crepe Printed Palazzo,Palazzo,Printed Palazzo,Orange,Crepe,"XS,S,XL,XXL",Vacation,Monsoon,Indo-Western,780,3.0,Lotus Couture
+P0180,Aaranya Red Silk Shirt-Skirt Set,Co-ord Set,Shirt-Skirt Set,Red,Silk,"XS,M,L,XL",Casual,Winter,Contemporary,2740,4.4,Aaranya
+P0396,Chic Threads Blue Net Bootcut,Jeans,Bootcut,Blue,Net,"S,M,L,XL,XXL",Casual,Monsoon,Indo-Western,1320,2.9,Chic Threads
+P0307,Vastraa Mustard Crepe Wide Leg Jumpsuit,Jumpsuit,Wide Leg Jumpsuit,Mustard,Crepe,"XS,S,M,L,XXL",Festive,Summer,Contemporary,1830,3.2,Vastraa
+P0333,Rangrez Maroon Velvet A-Line Skirt,Skirt,A-Line Skirt,Maroon,Velvet,"S,L,XL,XXL",Vacation,Summer,Minimalist,1020,3.0,Rangrez
+P0284,Chic Threads Blue Rayon A-Line Lehenga,Lehenga,A-Line Lehenga,Blue,Rayon,"XS,S,M,L,XL,XXL",Vacation,Monsoon,Indo-Western,5870,3.4,Chic Threads
+P0151,Chic Threads Teal Chiffon Culotte Jumpsuit,Jumpsuit,Culotte Jumpsuit,Teal,Chiffon,"XS,M,L,XL,XXL",Party,All Season,Western,1580,3.4,Chic Threads
+P0221,Urban Weave Navy Silk Maxi Dress,Dress,Maxi Dress,Navy,Silk,"XS,S,M,L,XL,XXL",Wedding,Monsoon,Western,2760,3.8,Urban Weave
+P0066,Chic Threads Pink Velvet Party Lehenga,Lehenga,Party Lehenga,Pink,Velvet,"XS,S,M,L,XL,XXL",Office,All Season,Minimalist,5600,3.6,Chic Threads
+P0309,Meraki Styles Teal Linen Circular Lehenga,Lehenga,Circular Lehenga,Teal,Linen,"XS,S,M,L,XL,XXL",Office,Monsoon,Indo-Western,6810,4.8,Meraki Styles
+P0113,Urban Weave Pink Cotton Skinny Fit,Jeans,Skinny Fit,Pink,Cotton,"L,XL,XXL",Wedding,Monsoon,Minimalist,1050,3.4,Urban Weave
+P0071,Vastraa Navy Silk Solid Palazzo,Palazzo,Solid Palazzo,Navy,Silk,"XS,S,L,XL,XXL",Vacation,All Season,Traditional,1260,4.1,Vastraa
+P0055,Lotus Couture Mustard Georgette Wrap Skirt,Skirt,Wrap Skirt,Mustard,Georgette,"XS,S,M,L,XL,XXL",Vacation,All Season,Indo-Western,870,4.5,Lotus Couture
+P0045,Zara Bloom Navy Satin Banarasi Saree,Saree,Banarasi Saree,Navy,Satin,"XS,S,M,XL,XXL",Casual,Winter,Western,2420,4.5,Zara Bloom
+P0028,Saffron Studio Beige Velvet Patiala Suit,Salwar Suit,Patiala Suit,Beige,Velvet,"XS,S,M,L,XXL",Party,Summer,Indo-Western,2350,2.9,Saffron Studio
+P0037,Meraki Styles White Crepe Maxi Dress,Dress,Maxi Dress,White,Crepe,"XS,S,M,L,XL,XXL",Casual,Monsoon,Minimalist,1640,3.5,Meraki Styles
+P0056,Chic Threads Pink Satin Fitted Jumpsuit,Jumpsuit,Fitted Jumpsuit,Pink,Satin,"XS,S,M,L,XXL",Party,All Season,Traditional,1870,3.1,Chic Threads
+P0109,Meraki Styles Navy Rayon Straight Suit,Salwar Suit,Straight Suit,Navy,Rayon,"XS,S,L,XL,XXL",Vacation,Winter,Contemporary,1440,3.8,Meraki Styles
+P0330,Lotus Couture White Georgette Culotte Jumpsuit,Jumpsuit,Culotte Jumpsuit,White,Georgette,"XS,S,M,L,XL,XXL",Party,All Season,Bohemian,1590,3.5,Lotus Couture
+P0061,Zara Bloom Black Satin Pleated Skirt,Skirt,Pleated Skirt,Black,Satin,"M,L,XL",Traditional,Monsoon,Traditional,1250,3.3,Zara Bloom
+P0191,Aaranya Yellow Satin Off-Shoulder Top,Top,Off-Shoulder Top,Yellow,Satin,"S,L,XXL",Formal,Monsoon,Traditional,750,4.7,Aaranya
+P0192,Aaranya Red Crepe Anarkali Suit,Salwar Suit,Anarkali Suit,Red,Crepe,"XS,S,M,L,XL,XXL",Traditional,All Season,Bohemian,1620,3.8,Aaranya
+P0207,Lotus Couture Red Polyester Evening Gown,Gown,Evening Gown,Red,Polyester,"XS,S,M,L,XL,XXL",Formal,Summer,Contemporary,3220,3.3,Lotus Couture
+P0402,Aaranya Maroon Net Pleated Skirt,Skirt,Pleated Skirt,Maroon,Net,"XS,M,L,XXL",Vacation,Winter,Traditional,1190,4.8,Aaranya
+P0169,Zara Bloom Orange Linen A-Line Lehenga,Lehenga,A-Line Lehenga,Orange,Linen,"XS,L,XXL",Vacation,All Season,Indo-Western,6440,4.3,Zara Bloom
+P0379,Urban Weave Purple Velvet Culottes,Palazzo,Culottes,Purple,Velvet,"XS,S,M,L,XL,XXL",Party,Winter,Western,1030,4.1,Urban Weave
+P0063,Rangrez Teal Linen Wrap Dress,Dress,Wrap Dress,Teal,Linen,"XS,S,M,L,XXL",Festive,Winter,Indo-Western,1520,4.9,Rangrez
+P0122,Nirvana Fashion Teal Georgette Angrakha,Kurti,Angrakha,Teal,Georgette,"XS,M,L,XL,XXL",Traditional,All Season,Bohemian,1070,4.4,Nirvana Fashion
+P0270,Saffron Studio Beige Denim High-Low,Kurti,High-Low,Beige,Denim,"XS,S,M,L,XL,XXL",Office,Summer,Contemporary,740,3.8,Saffron Studio
+P0382,Aaranya White Polyester Anarkali Suit,Salwar Suit,Anarkali Suit,White,Polyester,"XS,S,M,L,XL,XXL",Casual,Winter,Western,1240,4.4,Aaranya
+P0343,Nirvana Fashion Green Georgette Blouse,Top,Blouse,Green,Georgette,"XS,L,XL",Formal,Monsoon,Traditional,970,4.8,Nirvana Fashion
+P0062,Aaranya Green Satin Blouse,Top,Blouse,Green,Satin,"XS,M,L,XL,XXL",Party,Summer,Contemporary,660,3.4,Aaranya
+P0257,Vastraa Maroon Satin Angrakha,Kurti,Angrakha,Maroon,Satin,"XS,S,M,L,XL",Formal,Monsoon,Contemporary,940,4.2,Vastraa
+P0058,Vastraa Orange Silk Pencil Skirt,Skirt,Pencil Skirt,Orange,Silk,"XS,S,M,L,XL,XXL",Traditional,Summer,Contemporary,1130,3.6,Vastraa
+P0303,Urban Weave White Net Party Lehenga,Lehenga,Party Lehenga,White,Net,"XS,M,L,XL,XXL",Party,All Season,Indo-Western,8320,4.2,Urban Weave
+P0072,Vastraa Maroon Net Fit and Flare Gown,Gown,Fit and Flare Gown,Maroon,Net,"S,L,XL,XXL",Traditional,Summer,Contemporary,4500,3.8,Vastraa
+P0204,Meraki Styles Black Silk Printed Palazzo,Palazzo,Printed Palazzo,Black,Silk,"XS,M,L,XL,XXL",Office,Winter,Western,790,4.1,Meraki Styles
+P0047,Zara Bloom Red Cotton Bridal Lehenga,Lehenga,Bridal Lehenga,Red,Cotton,"XS,S,M,L,XL,XXL",Traditional,All Season,Contemporary,3720,3.3,Zara Bloom
+P0319,Saffron Studio Orange Polyester Wide Leg Jumpsuit,Jumpsuit,Wide Leg Jumpsuit,Orange,Polyester,"XS,S,M",Casual,All Season,Minimalist,1100,4.5,Saffron Studio
+P0209,Vastraa Mustard Crepe Two-Piece Set,Co-ord Set,Two-Piece Set,Mustard,Crepe,"L,XL,XXL",Festive,Monsoon,Contemporary,1990,4.7,Vastraa
+P0310,Aaranya Black Polyester Sharara Suit,Salwar Suit,Sharara Suit,Black,Polyester,"XS,M,XL,XXL",Casual,Monsoon,Minimalist,1060,3.5,Aaranya
+P0374,Lotus Couture Maroon Net A-Line Lehenga,Lehenga,A-Line Lehenga,Maroon,Net,"XS,M,L",Vacation,Summer,Traditional,6110,4.6,Lotus Couture
+P0347,Rangrez Red Silk Ball Gown,Gown,Ball Gown,Red,Silk,"XS,S,L",Festive,Monsoon,Minimalist,6680,2.9,Rangrez
+P0043,Urban Weave Green Polyester Off-Shoulder Top,Top,Off-Shoulder Top,Green,Polyester,"XS,S,M,XXL",Festive,Summer,Western,540,3.1,Urban Weave
+P0029,Meraki Styles Pink Satin Chiffon Saree,Saree,Chiffon Saree,Pink,Satin,"XS,S,XL,XXL",Wedding,All Season,Bohemian,2120,4.6,Meraki Styles
+P0410,Lotus Couture Black Silk Maxi Dress,Dress,Maxi Dress,Black,Silk,"XS,S,M,XL,XXL",Party,Monsoon,Minimalist,1850,,Lotus Couture
+P0403,Vastraa Blue Cotton Culotte Jumpsuit,Jumpsuit,Culotte Jumpsuit,Blue,Cotton,"S,M,L,XL,XXL",Formal,Monsoon,Bohemian,1830,4.6,Vastraa
+P0022,Meraki Styles Navy Chiffon Bootcut,Jeans,Bootcut,Navy,Chiffon,"S,L,XL,XXL",Formal,Monsoon,Minimalist,960,4.4,Meraki Styles
+P0091,Saffron Studio Maroon Velvet Flared,Jeans,Flared,Maroon,Velvet,"XS,S,M,L,XL,XXL",Festive,All Season,Minimalist,1870,4.0,Saffron Studio
+P0143,Aaranya Navy Satin Angrakha,Kurti,Angrakha,Navy,Satin,"XS,S,M,L,XL,XXL",Vacation,All Season,Traditional,1290,4.3,Aaranya
+P0133,Vastraa Yellow Georgette Off-Shoulder Top,Top,Off-Shoulder Top,Yellow,Georgette,"XS,L,XXL",Festive,Winter,Contemporary,660,2.9,Vastraa
+P0367,Vastraa Grey Satin Silk Saree,Saree,Silk Saree,Grey,Satin,"S,L,XL",Wedding,Summer,Contemporary,2600,4.8,Vastraa
+P0070,Nirvana Fashion Maroon Linen Chiffon Saree,Saree,Chiffon Saree,Maroon,Linen,"M,XL,XXL",Formal,All Season,Minimalist,1850,4.9,Nirvana Fashion
+P0363,Meraki Styles Yellow Silk Bridal Lehenga,Lehenga,Bridal Lehenga,Yellow,Silk,"XS,S,M,L,XL,XXL",Party,Winter,Bohemian,8850,4.5,Meraki Styles
+P0082,Vastraa Teal Linen Party Lehenga,Lehenga,Party Lehenga,Teal,Linen,"S,M,XL,XXL",Office,Winter,Western,4450,4.5,Vastraa
+P0383,Meraki Styles Blue Silk Georgette Saree,Saree,Georgette Saree,Blue,Silk,"XS,L,XL,XXL",Wedding,All Season,Western,3500,3.1,Meraki Styles
+P0019,Urban Weave Black Satin Shirt-Skirt Set,Co-ord Set,Shirt-Skirt Set,Black,Satin,"XS,S,XL",Festive,Summer,Western,1930,4.1,Urban Weave
+P0415,Zara Bloom Blue Denim Printed Palazzo,Palazzo,Printed Palazzo,Blue,Denim,"S,M,L,XL,XXL",Vacation,Monsoon,Contemporary,780,3.9,Zara Bloom
+P0384,Nirvana Fashion Red Velvet Solid Palazzo,Palazzo,Solid Palazzo,Red,Velvet,"XS,S,L,XL,XXL",Wedding,Monsoon,Indo-Western,890,3.8,Nirvana Fashion
+P0287,Aaranya Green Linen Straight Suit,Salwar Suit,Straight Suit,Green,Linen,"XS,S,M,L,XL,XXL",Office,Monsoon,Indo-Western,1840,4.3,Aaranya
+P0249,Saffron Studio White Polyester Straight Suit,Salwar Suit,Straight Suit,White,Polyester,"S,L,XL",Office,Winter,Western,1310,3.7,Saffron Studio
+P0238,Lotus Couture Teal Net Fit and Flare Gown,Gown,Fit and Flare Gown,Teal,Net,"S,M,L",Wedding,All Season,Indo-Western,5460,4.2,Lotus Couture
+P0159,Vastraa Black Polyester Georgette Saree,Saree,Georgette Saree,Black,Polyester,"S,M,XL,XXL",Formal,Summer,Indo-Western,1440,4.0,Vastraa
+P0126,Zara Bloom Maroon Rayon Printed Palazzo,Palazzo,Printed Palazzo,Maroon,Rayon,"S,M,XXL",Office,Monsoon,Minimalist,420,3.1,Zara Bloom
+P0015,Aaranya Blue Denim Sharara Suit,Salwar Suit,Sharara Suit,Blue,Denim,"XS,S,M,L,XL,XXL",Casual,Winter,Bohemian,1420,3.3,Aaranya
+P0099,Urban Weave Red Velvet Solid Palazzo,Palazzo,Solid Palazzo,Red,Velvet,"XS,L,XXL",Vacation,Monsoon,Minimalist,860,5.0,Urban Weave
+P0077,Aaranya Teal Cotton Evening Gown,Gown,Evening Gown,Teal,Cotton,"M,L,XL",Party,Winter,Minimalist,3110,3.8,Aaranya
+P0121,Saffron Studio Red Silk Pleated Skirt,Skirt,Pleated Skirt,Red,Silk,"XS,S,L,XXL",Wedding,Winter,Traditional,1370,4.4,Saffron Studio
+P0123,Chic Threads Teal Georgette Shift Dress,Dress,Shift Dress,Teal,Georgette,"XS,M,L,XL,XXL",Casual,All Season,Bohemian,2150,3.5,Chic Threads
+P0208,Chic Threads Beige Crepe Wide Leg Jumpsuit,Jumpsuit,Wide Leg Jumpsuit,Beige,Crepe,"XS,S,XL,XXL",Party,Summer,Bohemian,1740,5.0,Chic Threads
+P0121,Saffron Studio Red Silk Pleated Skirt,Skirt,Pleated Skirt,Red,Silk,"XS,S,L,XXL",Wedding,Winter,Traditional,1370,4.4,Saffron Studio
+P0132,Nirvana Fashion Red Net Skinny Fit,Jeans,Skinny Fit,Red,Net,"XS,M,L",Traditional,Winter,Contemporary,1570,4.0,Nirvana Fashion
+P0083,Lotus Couture Maroon Crepe Three-Piece Set,Co-ord Set,Three-Piece Set,Maroon,Crepe,"XS,S,L,XXL",Vacation,Monsoon,Contemporary,2060,4.6,Lotus Couture
+P0147,Nirvana Fashion Teal Silk Shift Dress,Dress,Shift Dress,Teal,Silk,"XS,S,M,L,XL,XXL",Festive,Winter,Minimalist,2260,4.9,Nirvana Fashion
+P0411,Saffron Studio Red Net Peplum Top,Top,Peplum Top,Red,Net,"XS,S,M,L,XL,XXL",Casual,Summer,Western,890,5.0,Saffron Studio
+P0212,Rangrez Black Linen Pleated Skirt,Skirt,Pleated Skirt,Black,Linen,"S,M,XXL",Festive,Monsoon,Indo-Western,1110,3.8,Rangrez
+P0105,Chic Threads Beige Crepe Straight Cut,Kurti,Straight Cut,Beige,Crepe,"XS,M,L",Office,All Season,Minimalist,1080,4.4,Chic Threads
+P0033,Meraki Styles Pink Velvet Angrakha,Kurti,Angrakha,Pink,Velvet,"XS,S,M,L,XL,XXL",Casual,Monsoon,Indo-Western,1460,2.9,Meraki Styles
+P0164,Rangrez Beige Satin Culottes,Palazzo,Culottes,Beige,Satin,"XS,S,M,L,XL,XXL",Vacation,All Season,Contemporary,920,3.3,Rangrez
+P0211,Chic Threads Green Denim Mom Fit,Jeans,Mom Fit,Green,Denim,"XS,S,L,XL,XXL",Vacation,All Season,Traditional,1540,3.5,Chic Threads
+P0325,Vastraa Green Velvet Solid Palazzo,Palazzo,Solid Palazzo,Green,Velvet,"XS,S,M,L",Festive,Winter,Western,960,3.3,Vastraa
+P0351,Zara Bloom Beige Velvet Georgette Saree,Saree,Georgette Saree,Beige,Velvet,"S,L,XL,XXL",Traditional,All Season,Western,2250,3.3,Zara Bloom
+P0078,Urban Weave Pink Silk Georgette Saree,Saree,Georgette Saree,Pink,Silk,"XS,S,L",Festive,All Season,Minimalist,2190,3.5,Urban Weave
+P0124,Vastraa Teal Georgette Circular Lehenga,Lehenga,Circular Lehenga,Teal,Georgette,"XS,S,M,L,XL",Vacation,Monsoon,Western,4460,3.5,Vastraa
+P0076,Chic Threads Teal Linen Fitted Jumpsuit,Jumpsuit,Fitted Jumpsuit,Teal,Linen,"XS,S,M,L,XL,XXL",Office,Summer,Western,1650,3.5,Chic Threads
+P0237,Rangrez Mustard Velvet Anarkali Suit,Salwar Suit,Anarkali Suit,Mustard,Velvet,"XS,L,XL",Vacation,Monsoon,Traditional,2300,4.0,Rangrez
+P0385,Meraki Styles Grey Georgette Peplum Top,Top,Peplum Top,Grey,Georgette,"XS,S,M,L,XL,XXL",Party,Winter,Traditional,950,4.4,Meraki Styles
+P0395,Saffron Studio Green Velvet Maxi Dress,Dress,Maxi Dress,Green,Velvet,"XS,S,M,XL,XXL",Party,Winter,Contemporary,1950,5.0,Saffron Studio
+P0268,Lotus Couture Grey Satin Ball Gown,Gown,Ball Gown,Grey,Satin,"XS,S,M,L,XL,XXL",Festive,Winter,Contemporary,4040,2.8,Lotus Couture
+P0031,Rangrez Purple Net Peplum Top,Top,Peplum Top,Purple,Net,"S,M,XXL",Vacation,Winter,Indo-Western,790,3.5,Rangrez
+P0321,Saffron Studio Maroon Net Blouse,Top,Blouse,Maroon,Net,"XS,M,L,XL,XXL",Casual,Summer,Western,600,4.3,Saffron Studio
+P0290,Meraki Styles White Silk Printed Palazzo,Palazzo,Printed Palazzo,White,Silk,"XS,S,M",Vacation,Summer,Traditional,960,4.8,Meraki Styles
+P0223,Chic Threads Purple Silk Wide Leg Jumpsuit,Jumpsuit,Wide Leg Jumpsuit,Purple,Silk,"XS,S,M,XL,XXL",Vacation,Monsoon,Contemporary,2350,4.5,Chic Threads
+P0387,Meraki Styles Maroon Chiffon Chiffon Saree,Saree,Chiffon Saree,Maroon,Chiffon,"XS,S,M,XL",Formal,Summer,Contemporary,2400,3.0,Meraki Styles
+P0273,Chic Threads Green Crepe Straight Suit,Salwar Suit,Straight Suit,Green,Crepe,"S,L,XXL",Office,All Season,Contemporary,2030,4.9,Chic Threads
+P0327,Chic Threads Blue Polyester Wrap Skirt,Skirt,Wrap Skirt,Blue,Polyester,"XS,S,M,L,XL,XXL",Wedding,Winter,Traditional,680,2.9,Chic Threads
+P0138,Nirvana Fashion Black Rayon Party Lehenga,Lehenga,Party Lehenga,Black,Rayon,"S,M,L,XL",Traditional,Summer,Traditional,6380,2.8,Nirvana Fashion
+P0240,Meraki Styles White Rayon Fitted Jumpsuit,Jumpsuit,Fitted Jumpsuit,White,Rayon,"XS,S,M,L",Wedding,Winter,Traditional,1920,2.9,Meraki Styles
+P0378,Zara Bloom Teal Crepe Patiala Suit,Salwar Suit,Patiala Suit,Teal,Crepe,"XS,S,M,L,XL,XXL",Casual,Winter,Traditional,1760,3.0,Zara Bloom
+P0256,Saffron Studio Blue Polyester Georgette Saree,Saree,Georgette Saree,Blue,Polyester,"S,M,XL,XXL",Office,Winter,Bohemian,1800,3.2,Saffron Studio
+P0296,Urban Weave Red Cotton Skinny Fit,Jeans,Skinny Fit,Red,Cotton,"XS,S,M,L,XL",Casual,Winter,Traditional,1000,3.9,Urban Weave
+P0096,Urban Weave Pink Velvet Bridal Lehenga,Lehenga,Bridal Lehenga,Pink,Velvet,"XS,M,XXL",Casual,All Season,Indo-Western,7590,4.2,Urban Weave
+P0265,Chic Threads Red Chiffon Shift Dress,Dress,Shift Dress,Red,Chiffon,"XS,S,M,XL",Formal,Monsoon,Western,1510,4.6,Chic Threads
+P0322,Saffron Studio Purple Cotton A-Line Lehenga,Lehenga,A-Line Lehenga,Purple,Cotton,"XS,S,M,XL,XXL",Festive,All Season,Traditional,4290,3.6,Saffron Studio
+P0010,Rangrez Black Chiffon Pencil Skirt,Skirt,Pencil Skirt,Black,Chiffon,"S,XL,XXL",Formal,Summer,Contemporary,970,4.9,Rangrez
+P0093,Chic Threads Black Linen Bootcut,Jeans,Bootcut,Black,Linen,"S,M,L",Formal,Monsoon,Western,1330,3.8,Chic Threads
+P0281,Vastraa Mustard Crepe Tunic,Top,Tunic,Mustard,Crepe,"XS,L,XXL",Office,Winter,Traditional,890,4.0,Vastraa
+P0233,Meraki Styles White Georgette Two-Piece Set,Co-ord Set,Two-Piece Set,White,Georgette,"XS,S,M,L,XL,XXL",Casual,Winter,Traditional,2520,4.7,Meraki Styles
+P0413,Meraki Styles Navy Velvet Straight Suit,Salwar Suit,Straight Suit,Navy,Velvet,"XS,M,L,XXL",Wedding,All Season,Indo-Western,2180,4.3,Meraki Styles
+P0370,Rangrez White Crepe Anarkali,Kurti,Anarkali,White,Crepe,"XS,M,XL,XXL",Festive,All Season,Traditional,1050,3.1,Rangrez
+P0129,Nirvana Fashion Mustard Net Maxi Dress,Dress,Maxi Dress,Mustard,Net,"XS,S,M,L,XL,XXL",Vacation,Summer,Contemporary,1950,3.8,Nirvana Fashion
+P0372,Lotus Couture Navy Satin Printed Palazzo,Palazzo,Printed Palazzo,Navy,Satin,"S,M,L",Formal,Monsoon,Minimalist,620,2.9,Lotus Couture
+P0213,Meraki Styles Navy Silk Culottes,Palazzo,Culottes,Navy,Silk,"XS,S,M,L,XL,XXL",Wedding,All Season,Western,910,3.9,Meraki Styles
+P0103,Rangrez Beige Denim Shift Dress,Dress,Shift Dress,Beige,Denim,"XS,M,L,XL",Formal,Monsoon,Indo-Western,1380,4.7,Rangrez
+P0161,Nirvana Fashion White Net Banarasi Saree,Saree,Banarasi Saree,White,Net,"XS,S,M,L,XL,XXL",Party,Monsoon,Indo-Western,2790,4.1,Nirvana Fashion
+P0277,Zara Bloom Blue Crepe Straight Fit,Jeans,Straight Fit,Blue,Crepe,"S,M,L",Wedding,All Season,Bohemian,1250,4.0,Zara Bloom
+P0340,Rangrez Mustard Georgette Evening Gown,Gown,Evening Gown,Mustard,Georgette,"XS,S,M,L,XL,XXL",Wedding,Monsoon,Indo-Western,4850,4.6,Rangrez
+P0222,Urban Weave Maroon Chiffon Evening Gown,Gown,Evening Gown,Maroon,Chiffon,"XS,S,M,L,XL,XXL",Formal,All Season,Minimalist,4980,4.8,Urban Weave
+P0386,Aaranya Teal Crepe Ball Gown,Gown,Ball Gown,Teal,Crepe,"XS,L,XL",Party,Summer,Bohemian,4020,3.7,Aaranya
+P0259,Lotus Couture Navy Denim Culotte Jumpsuit,Jumpsuit,Culotte Jumpsuit,Navy,Denim,"XS,S,M,L,XL,XXL",Festive,Monsoon,Western,1340,4.1,Lotus Couture
+P0155,Chic Threads Maroon Georgette Culottes,Palazzo,Culottes,Maroon,Georgette,"XS,S,M,L,XL,XXL",Festive,Winter,Indo-Western,840,4.8,Chic Threads
+P0334,Chic Threads Grey Satin A-Line Lehenga,Lehenga,A-Line Lehenga,Grey,Satin,"XS,M,XXL",Wedding,Summer,Western,5170,2.9,Chic Threads
+P0040,Lotus Couture Mustard Linen High-Low,Kurti,High-Low,Mustard,Linen,"XS,M,L,XL,XXL",Party,All Season,Western,930,3.2,Lotus Couture
+P0178,Saffron Studio Beige Denim Shirt-Skirt Set,Co-ord Set,Shirt-Skirt Set,Beige,Denim,"XS,M,XL,XXL",Traditional,All Season,Traditional,2040,3.2,Saffron Studio
+P0108,Aaranya Grey Georgette Wrap Dress,Dress,Wrap Dress,Grey,Georgette,"XS,M,XXL",Party,Monsoon,Minimalist,1740,4.5,Aaranya
+P0219,Rangrez Navy Linen Mermaid Gown,Gown,Mermaid Gown,Navy,Linen,"XS,S,M,L,XL",Party,Summer,Contemporary,4310,5.0,Rangrez
+P0244,Aaranya Maroon Crepe Flared,Jeans,Flared,Maroon,Crepe,"XS,S,L",Traditional,Monsoon,Bohemian,990,2.9,Aaranya
+P0272,Meraki Styles Navy Crepe Shift Dress,Dress,Shift Dress,Navy,Crepe,"XS,S,M,L,XL",Festive,Monsoon,Minimalist,1540,4.0,Meraki Styles
+P0414,Zara Bloom White Georgette Bridal Lehenga,Lehenga,Bridal Lehenga,White,Georgette,"XS,S,XXL",Traditional,All Season,Contemporary,5630,3.2,Zara Bloom
+P0035,Vastraa Yellow Denim Straight Suit,Salwar Suit,Straight Suit,Yellow,Denim,"XS,S,M,L,XL,XXL",Festive,All Season,Indo-Western,2040,4.2,Vastraa
+P0140,Meraki Styles Purple Linen Fitted Jumpsuit,Jumpsuit,Fitted Jumpsuit,Purple,Linen,"S,XL,XXL",Wedding,Monsoon,Indo-Western,1540,4.0,Meraki Styles
+P0393,Meraki Styles Green Denim Two-Piece Set,Co-ord Set,Two-Piece Set,Green,Denim,"XS,S,M,L,XL,XXL",Party,All Season,Indo-Western,2280,3.3,Meraki Styles
+P9003,Rangrez Purple Net Peplum Top,,Peplum Top,Purple,Net,"S,M,XXL",Vacation,Winter,Indo-Western,790,3.5,Rangrez
+P0049,Vastraa Orange Denim Straight Suit,Salwar Suit,Straight Suit,Orange,Denim,"M,L,XL",Festive,All Season,Bohemian,1300,3.3,Vastraa
+P0297,Chic Threads Maroon Polyester Straight Suit,Salwar Suit,Straight Suit,Maroon,Polyester,"XS,M,L",Casual,Monsoon,Traditional,1570,3.2,Chic Threads
+P0368,Rangrez Green Rayon Cotton Saree,Saree,Cotton Saree,Green,Rayon,"XS,M,L,XL,XXL",Vacation,Summer,Contemporary,1560,2.9,Rangrez
+P0048,Chic Threads Pink Silk Ball Gown,Gown,Ball Gown,Pink,Silk,"XS,S,M",Wedding,Winter,Indo-Western,7130,4.6,Chic Threads
+P0320,Aaranya White Denim Two-Piece Set,Co-ord Set,Two-Piece Set,White,Denim,"XS,S,L,XL,XXL",Festive,Monsoon,Traditional,2410,3.9,Aaranya
+P0116,Vastraa Mustard Cotton Wrap Skirt,Skirt,Wrap Skirt,Mustard,Cotton,"XS,S,M,L,XL,XXL",Office,Monsoon,Contemporary,840,4.5,Vastraa
+P0206,Saffron Studio Teal Satin Sharara Suit,Salwar Suit,Sharara Suit,Teal,Satin,"XS,S,M,L,XL,XXL",Festive,Summer,Contemporary,1670,3.8,Saffron Studio
+P0400,Rangrez Yellow Rayon Pleated Skirt,Skirt,Pleated Skirt,Yellow,Rayon,"XS,S,M,L,XL,XXL",Vacation,Summer,Western,550,4.1,Rangrez
+P0153,Nirvana Fashion Grey Georgette Culottes,Palazzo,Culottes,Grey,Georgette,"XS,S,M,L,XL,XXL",Festive,Monsoon,Minimalist,820,4.5,Nirvana Fashion
+P0025,Zara Bloom Orange Linen Solid Palazzo,Palazzo,Solid Palazzo,Orange,Linen,"XS,M,L,XL",Traditional,Summer,Bohemian,700,4.6,Zara Bloom
+P0136,Meraki Styles Beige Velvet Three-Piece Set,Co-ord Set,Three-Piece Set,Beige,Velvet,"XS,S,L,XL,XXL",Casual,Monsoon,Contemporary,2590,4.5,Meraki Styles
+P0148,Urban Weave Grey Crepe Georgette Saree,Saree,Georgette Saree,Grey,Crepe,"XS,S,M,L,XL,XXL",Traditional,Monsoon,Traditional,2040,4.1,Urban Weave
+P0110,Saffron Studio Orange Linen Fitted Jumpsuit,Jumpsuit,Fitted Jumpsuit,Orange,Linen,"S,M,L",Traditional,Winter,Indo-Western,1630,3.8,Saffron Studio
+P0275,Rangrez Teal Denim Fitted Jumpsuit,Jumpsuit,Fitted Jumpsuit,Teal,Denim,"XS,S,M,L,XL,XXL",Festive,Summer,Western,1660,4.3,Rangrez
+P0039,Meraki Styles Orange Net Printed Palazzo,Palazzo,Printed Palazzo,Orange,Net,"XS,S,M,XL,XXL",Festive,All Season,Bohemian,710,3.8,Meraki Styles
+P0326,Lotus Couture Orange Velvet Skinny Fit,Jeans,Skinny Fit,Orange,Velvet,"XS,L,XL,XXL",Party,All Season,Contemporary,1500,3.3,Lotus Couture
+P0392,Chic Threads Teal Velvet Cotton Saree,Saree,Cotton Saree,Teal,Velvet,"XS,S,L,XL,XXL",Formal,Summer,Bohemian,3210,3.9,Chic Threads
+P0104,Vastraa Purple Satin Anarkali Suit,Salwar Suit,Anarkali Suit,Purple,Satin,"XS,S,M,L,XL",Office,Monsoon,Contemporary,1740,3.2,Vastraa
+P0224,Rangrez Grey Denim Cotton Saree,Saree,Cotton Saree,Grey,,"XS,S,M,L,XL,XXL",Traditional,All Season,Bohemian,2250,4.5,Rangrez
+P0187,Zara Bloom Red Satin Banarasi Saree,Saree,Banarasi Saree,Red,Satin,"S,L,XL",Traditional,Summer,Minimalist,1990,4.7,Zara Bloom
+P0154,Saffron Studio White Crepe Solid Palazzo,Palazzo,Solid Palazzo,White,Crepe,"S,L,XXL",Wedding,Winter,Contemporary,670,3.4,Saffron Studio
+P0315,Saffron Studio Beige Denim Wide Leg Jumpsuit,Jumpsuit,Wide Leg Jumpsuit,Beige,Denim,"XS,S,M,L,XL,XXL",Festive,Summer,Bohemian,1570,4.1,Saffron Studio
+P0086,Lotus Couture Yellow Linen Ball Gown,Gown,Ball Gown,Yellow,Linen,"XS,M,XXL",Festive,All Season,Bohemian,3840,4.0,Lotus Couture
+P0174,Lotus Couture White Net A-Line Dress,Dress,A-Line Dress,White,Net,"S,M,L,XXL",Casual,Winter,Bohemian,2100,4.7,Lotus Couture
+P0342,Lotus Couture Red Crepe Mermaid Gown,Gown,Mermaid Gown,Red,Crepe,"XS,M,L",Formal,Monsoon,Contemporary,4150,3.3,Lotus Couture
+P0258,Zara Bloom Maroon Velvet Peplum Top,Top,Peplum Top,Maroon,Velvet,"S,M,XL,XXL",Office,Monsoon,Contemporary,1190,3.2,Zara Bloom
+P0255,Lotus Couture Orange Denim Tunic,Top,Tunic,Orange,Denim,"S,XL,XXL",Festive,Winter,Indo-Western,580,2.8,Lotus Couture
+P0127,Nirvana Fashion Orange Silk A-Line Lehenga,Lehenga,A-Line Lehenga,Orange,Silk,"S,L,XL,XXL",Festive,Monsoon,Minimalist,8370,4.1,Nirvana Fashion
+P0106,Saffron Studio Red Linen Evening Gown,Gown,Evening Gown,Red,Linen,"XS,S,L,XL,XXL",Formal,All Season,Bohemian,4160,4.7,Saffron Studio
+P0346,Aaranya Green Georgette Anarkali Suit,Salwar Suit,Anarkali Suit,Green,Georgette,"S,M,XL",Party,Monsoon,Traditional,2280,3.4,Aaranya
+P0354,Lotus Couture Green Crepe Three-Piece Set,Co-ord Set,Three-Piece Set,Green,Crepe,"XS,L,XL",Festive,All Season,Contemporary,2250,4.7,Lotus Couture
+P0052,Lotus Couture Maroon Denim Angrakha,Kurti,Angrakha,Maroon,Denim,"XS,S,M,L,XL,XXL",Casual,Winter,Minimalist,960,3.8,Lotus Couture
+P0251,Urban Weave Pink Silk Straight Cut,Kurti,Straight Cut,Pink,Silk,"M,L,XL",Traditional,Monsoon,Minimalist,1310,3.5,Urban Weave
+P0051,Meraki Styles Pink Polyester Maxi Dress,Dress,Maxi Dress,Pink,Polyester,"XS,M,L",Vacation,Monsoon,Contemporary,1110,3.1,Meraki Styles
+P0294,Nirvana Fashion Yellow Chiffon Angrakha,Kurti,Angrakha,Yellow,Chiffon,"XS,L,XL,XXL",Traditional,All Season,Bohemian,940,3.7,Nirvana Fashion
+P0166,Vastraa Mustard Cotton Peplum Top,Top,Peplum Top,Mustard,Cotton,"XS,S,M,L,XL,XXL",Vacation,Monsoon,Indo-Western,540,3.1,Vastraa
+P0200,Lotus Couture Pink Crepe Culotte Jumpsuit,Jumpsuit,Culotte Jumpsuit,Pink,Crepe,"XS,S,XL,XXL",Casual,Winter,Minimalist,1360,4.4,Lotus Couture
+P0293,Rangrez Black Net A-Line Skirt,Skirt,A-Line Skirt,Black,Net,"L,XL,XXL",Party,Monsoon,Indo-Western,970,4.5,Rangrez
+P0194,Saffron Studio Purple Cotton Shirt-Skirt Set,Co-ord Set,Shirt-Skirt Set,Purple,Cotton,"XS,S,M,L,XL,XXL",Traditional,Monsoon,Bohemian,1270,,Saffron Studio
+P0163,Chic Threads Pink Georgette Mermaid Gown,Gown,Mermaid Gown,Pink,Georgette,"XS,S,M,L,XL,XXL",Vacation,Winter,Minimalist,4750,4.9,Chic Threads
+P0012,Saffron Studio Blue Silk Silk Saree,Saree,Silk Saree,Blue,Silk,"S,M,L,XXL",Casual,Monsoon,Traditional,2970,4.9,Saffron Studio
+P0302,Rangrez Maroon Polyester A-Line Skirt,Skirt,A-Line Skirt,Maroon,Polyester,"S,M,XL,XXL",Vacation,Monsoon,Minimalist,620,3.4,Rangrez
+P0241,Saffron Studio Maroon Satin Chiffon Saree,Saree,Chiffon Saree,Maroon,Satin,"L,XL,XXL",Party,All Season,Traditional,3310,4.5,Saffron Studio
+P0357,Zara Bloom White Georgette Printed Palazzo,Palazzo,Printed Palazzo,White,,"XS,S,M,L,XL,XXL",Traditional,All Season,Contemporary,710,3.3,Zara Bloom
+P0339,Nirvana Fashion Yellow Net Straight Cut,Kurti,Straight Cut,Yellow,Net,"XS,S,M,L,XXL",Wedding,Summer,Contemporary,1270,3.1,Nirvana Fashion
+P0137,Saffron Studio Purple Velvet Pencil Skirt,Skirt,Pencil Skirt,Purple,Velvet,"XS,S,M,L",Casual,All Season,Bohemian,1090,3.0,Saffron Studio
+P0216,Meraki Styles Navy Chiffon Tunic,Top,Tunic,Navy,,"XS,L,XXL",Wedding,Monsoon,Contemporary,890,4.2,Meraki Styles
+P0264,Vastraa Pink Satin Pencil Skirt,Skirt,Pencil Skirt,Pink,Satin,"S,M,L,XL,XXL",Traditional,Monsoon,Minimalist,870,3.9,Vastraa
+P0291,Chic Threads Maroon Satin Fitted Jumpsuit,Jumpsuit,Fitted Jumpsuit,Maroon,Satin,"XS,M,XL",Party,Winter,Minimalist,2220,3.8,Chic Threads
+P0217,Lotus Couture Orange Polyester Pleated Skirt,Skirt,Pleated Skirt,Orange,Polyester,"XS,S,M,L,XL,XXL",Festive,All Season,Bohemian,480,5.0,Lotus Couture
+P0337,Zara Bloom Orange Satin Banarasi Saree,Saree,Banarasi Saree,Orange,Satin,"S,M,L,XL,XXL",Formal,All Season,Contemporary,2900,4.2,Zara Bloom
+P0236,Urban Weave Purple Velvet Bodycon,Dress,Bodycon,Purple,Velvet,"S,L,XL",Office,Winter,Indo-Western,2470,3.3,Urban Weave
+P0020,Meraki Styles Beige Velvet Three-Piece Set,Co-ord Set,Three-Piece Set,Beige,Velvet,"XS,S,M,XL,XXL",Festive,Summer,Traditional,2660,3.8,Meraki Styles
+P0167,Urban Weave Yellow Net Angrakha,Kurti,Angrakha,Yellow,Net,"XS,S,M,L,XL",Festive,Winter,Indo-Western,1480,5.0,Urban Weave
+P0276,Zara Bloom Green Denim Bodycon,Dress,Bodycon,Green,Denim,"XS,L,XL,XXL",Office,All Season,Bohemian,1560,4.4,Zara Bloom
+P0011,Lotus Couture Blue Net Mermaid Gown,Gown,Mermaid Gown,Blue,Net,"XS,S,M,L,XL,XXL",Wedding,Monsoon,Bohemian,4490,4.1,Lotus Couture
+P0087,Chic Threads Mustard Georgette Shirt-Skirt Set,Co-ord Set,Shirt-Skirt Set,Mustard,Georgette,"XS,S,M,L,XXL",Office,Summer,Minimalist,1740,3.6,Chic Threads
+P0173,Vastraa Mustard Silk Straight Cut,Kurti,Straight Cut,Mustard,Silk,"XS,L,XL,XXL",Traditional,Winter,Bohemian,1330,4.7,Vastraa
+P0059,Nirvana Fashion Red Georgette Ball Gown,Gown,Ball Gown,Red,Georgette,"XS,S,M,L,XL,XXL",Formal,All Season,Minimalist,3620,2.8,Nirvana Fashion
+P0157,Saffron Studio Black Silk Printed Palazzo,Palazzo,Printed Palazzo,Black,Silk,"S,M,L,XXL",Festive,Winter,Minimalist,1060,4.1,Saffron Studio
+P0034,Zara Bloom Red Velvet Culottes,Palazzo,Culottes,Red,Velvet,"XS,S,L",Party,Summer,Bohemian,1150,3.2,Zara Bloom
+P0353,Chic Threads Yellow Velvet Mermaid Gown,Gown,Mermaid Gown,Yellow,Velvet,"S,L,XXL",Casual,Summer,Western,5690,3.7,Chic Threads
+P0044,Urban Weave Navy Velvet Pencil Skirt,Skirt,Pencil Skirt,Navy,Velvet,"XS,S,M,L,XL,XXL",Formal,Summer,Minimalist,1280,3.9,Urban Weave
+P0304,Rangrez Navy Net Skinny Fit,Jeans,Skinny Fit,Navy,Net,"S,M,XL,XXL",Traditional,Winter,Minimalist,1400,3.0,Rangrez

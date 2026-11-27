@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ladies' Dress Recommendation System</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark">&#10084;</span>
+        <span class="brand-name">Vastra<em>AI</em></span>
+      </div>
+      <div class="tagline">Ladies' Dress Recommendation System</div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="intro">
+      <h1>Find dresses made for your moment</h1>
+      <p>Tell us what you're looking for — our content-based recommendation engine compares your
+         preferences against every product's attributes using cosine similarity, and returns
+         the closest matches.</p>
+    </section>
+
+    <section class="panel">
+      <div id="backend-status" class="status-banner" hidden></div>
+
+      <form id="pref-form" class="pref-form">
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="category">Category</label>
+            <select id="category"><option value="">Any</option></select>
+          </div>
+
+          <div class="field">
+            <label for="dress_type">Dress Type</label>
+            <select id="dress_type"><option value="">Any</option></select>
+          </div>
+
+          <div class="field">
+            <label for="color">Color</label>
+            <select id="color"><option value="">Any</option></select>
+          </div>
+
+          <div class="field">
+            <label for="fabric">Fabric</label>
+            <select id="fabric"><option value="">Any</option></select>
+          </div>
+
+          <div class="field">
+            <label for="size">Size</label>
+            <select id="size"><option value="">Any</option></select>
+          </div>
+
+          <div class="field">
+            <label for="occasion">Occasion</label>
+            <select id="occasion"><option value="">Any</option></select>
+          </div>
+
+          <div class="field">
+            <label for="season">Season</label>
+            <select id="season"><option value="">Any</option></select>
+          </div>
+
+          <div class="field">
+            <label for="style">Style</label>
+            <select id="style"><option value="">Any</option></select>
+          </div>
+
+          <div class="field">
+            <label for="max_price">Maximum Budget (₹)</label>
+            <select id="max_price">
+              <option value="">No limit</option>
+              <option value="500">₹500</option>
+              <option value="1000">₹1,000</option>
+              <option value="2000" selected>₹2,000</option>
+              <option value="3000">₹3,000</option>
+              <option value="5000">₹5,000</option>
+              <option value="10000">₹10,000</option>
+              <option value="custom">Custom amount…</option>
+            </select>
+            <input type="number" id="custom_price" min="1" placeholder="Enter custom budget" hidden />
+          </div>
+
+          <div class="field">
+            <label for="top_k">Number of Recommendations</label>
+            <select id="top_k">
+              <option value="3">3</option>
+              <option value="5" selected>5</option>
+              <option value="10">10</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" id="recommend-btn">Recommend Dresses</button>
+          <button type="button" id="reset-btn" class="secondary-btn">Reset Preferences</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="results-section" class="results-section" hidden>
+      <div class="results-header">
+        <h2>Recommended For You</h2>
+        <span id="results-count" class="results-count"></span>
+      </div>
+      <div id="results-message" class="results-message" hidden></div>
+      <div id="results-grid" class="results-grid"></div>
+    </section>
+
+    <section id="loading" class="loading-state" hidden>
+      <div class="spinner"></div>
+      <p>Finding your best matches…</p>
+    </section>
+
+    <section id="error-state" class="error-state" hidden>
+      <p id="error-text"></p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Ladies' Dress Recommendation System &mdash; a Machine Learning college micro-project.
+       Content-based recommendation using cosine similarity. Not a real e-commerce store.</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
