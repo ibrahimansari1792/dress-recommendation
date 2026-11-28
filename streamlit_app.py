@@ -3,7 +3,7 @@ streamlit_app.py
 
 Streamlit version of the Ladies' Dress Recommendation System, for deployment on
 Streamlit Community Cloud. It is only a user interface: all ML logic (cleaning,
-one-hot encoding, cosine similarity, ranking) is reused from backend/.
+one-hot encoding, cosine similarity, ranking) is in preprocessing.py and recommender.py.
 
 Run locally:
     streamlit run streamlit_app.py
@@ -18,12 +18,13 @@ import sys
 import streamlit as st
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(BASE_DIR, "backend"))
+sys.path.insert(0, BASE_DIR)
 
 from preprocessing import load_and_clean       # noqa: E402
 from recommender import DressRecommender       # noqa: E402
 
-DATASET_PATH = os.path.join(BASE_DIR, "dataset", "ladies_dresses.csv")
+# Flat layout: the CSV sits in the same folder as this file.
+DATASET_PATH = os.path.join(BASE_DIR, "ladies_dresses.csv")
 
 st.set_page_config(page_title="Ladies' Dress Recommendation System", page_icon="👗", layout="wide")
 
